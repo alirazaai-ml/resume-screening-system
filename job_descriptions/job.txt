@@ -1,0 +1,38 @@
+Job Title: Software Engineer (Python / AI / Machine Learning)
+
+We are looking for a skilled Software Engineer with strong experience in Python and a solid understanding of machine learning and natural language processing.
+
+Key Responsibilities:
+- Develop and maintain scalable backend systems using Python
+- Build data processing pipelines for large datasets
+- Implement machine learning models for text analysis and classification
+- Work with NLP techniques such as tokenization, lemmatization, and feature extraction
+- Collaborate with cross-functional teams to design and deploy intelligent systems
+- Optimize algorithms for performance and efficiency
+
+Required Skills:
+- Strong proficiency in Python
+- Experience with libraries such as NumPy, Pandas, and scikit-learn
+- Familiarity with NLP libraries like spaCy or NLTK
+- Understanding of machine learning concepts and algorithms
+- Experience with data preprocessing and feature engineering
+- Knowledge of REST APIs and backend frameworks (FastAPI or Flask)
+
+Preferred Qualifications:
+- Experience with deep learning frameworks (TensorFlow or PyTorch)
+- Familiarity with transformer models like BERT or SentenceTransformers
+- Experience working with unstructured text data
+- Knowledge of cloud platforms (AWS, GCP, or Azure)
+- Understanding of software engineering best practices and version control (Git)
+
+Education:
+- Bachelor's degree in Computer Science, Software Engineering, IT, Data Sciencefrom src.model import ResumeScreeningSystem
+
+system = ResumeScreeningSystem()
+ranked_indices, scores = system.run(
+    resume_folder="resumes/",
+    job_description_path="job_descriptions/job.txt"
+) or related field
+
+Experience:
+- 1–3 years of experience in software development or machine learning
